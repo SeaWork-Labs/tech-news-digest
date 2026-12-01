@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "利用统一信源模型、质量评分及多格式输出功能生成科技新闻摘要。支持从RSS、Twitter/X KOL、Gi等六大渠道采集数据。"
+}
